@@ -1,1 +1,13 @@
-这里包含了EFArmor高级加密软件的使用帮助信息，计划涵盖三种语言：简体中文，繁体中文和英文。
+EFArmor Version 1.5.0 在线帮助文档
+
+简体中文
+
+繁体中文
+
+英文(English)
+
+EFArmor - **E**ncrypted **F**ile **Armor** Version 1.5.0
+
+**Copyright @ 2019,2020 Theo.Cai@outlook.com**
+**All right reserved.**
+
