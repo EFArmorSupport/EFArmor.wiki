@@ -6,6 +6,6 @@
 
 * [English(英文)](https://github.com/EFArmorSupport/EFArmor/blob/master/docs/ver1.5.0/en_US/EFArmor-Manual.pdf)
 
-**Copyright @ 2019,2020 **
+**Copyright @ 2019,2020**
 **All right reserved.**
 
